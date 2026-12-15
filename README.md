@@ -6,7 +6,6 @@ I architect and ship production mobile apps (**Flutter / Dart**), scalable web S
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/auwais-a-qureshi-42660120b/)
 [![Portfolio](https://img.shields.io/badge/Crio_Portfolio-00BFA5?style=flat-square&logo=googlechrome&logoColor=white)](https://www.crio.do/learn/portfolio/auwaisqureshi/)
-[![X](https://img.shields.io/badge/X-@Auwais__Q-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Auwais_Q)
 [![Email](https://img.shields.io/badge/Email-auwaisqureshi%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:auwaisqureshi@gmail.com)
 
 ---
